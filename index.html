@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      window.FontAwesomeConfig = {
+        autoReplaceSvg: 'nest',
+      };
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+        background-color: #1a1b23;
+        color: #ffffff;
+      }
+      ::-webkit-scrollbar {
+        display: none;
+      }
+      .bg-brand-gradient {
+        background: linear-gradient(135deg, #8B5CF6 0%, #3B82F6 100%);
+      }
+      .text-brand {
+        color: #8B5CF6;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              dark: {
+                DEFAULT: '#1a1b23',
+                surface: '#252631',
+                elevated: '#2d2e3b',
+                border: '#3a3b4a'
+              },
+              brand: {
+                purple: '#8B5CF6',
+                blue: '#3B82F6',
+                green: '#10B981'
+              }
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-dark min-h-screen pb-20">
+    <header id="header" class="fixed top-0 left-0 right-0 bg-dark/95 backdrop-blur-md border-b border-dark-border z-50">
+        <div class="px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-lg bg-brand-gradient flex items-center justify-center">
+                    <i class="fa-solid fa-gear text-white text-sm"></i>
+                </div>
+                <h1 class="text-xl font-semibold text-white">Settings</h1>
+            </div>
+            <button class="w-10 h-10 flex items-center justify-center rounded-full bg-dark-surface hover:bg-dark-elevated transition-colors">
+                <i class="fa-regular fa-bell text-lg text-gray-300"></i>
+            </button>
+        </div>
+        <div class="flex border-b border-dark-border overflow-x-auto scrollbar-hide px-2">
+            <button class="px-5 py-3 text-sm font-medium text-white border-b-2 border-brand-purple whitespace-nowrap">
+                Licenses
+            </button>
+            <button class="px-5 py-3 text-sm font-medium text-gray-400 hover:text-gray-200 transition-colors whitespace-nowrap">
+                Subscriptions
+            </button>
+            <button class="px-5 py-3 text-sm font-medium text-gray-400 hover:text-gray-200 transition-colors whitespace-nowrap">
+                Account
+            </button>
+        </div>
+    </header>
+
+    <main id="main-content" class="pt-[124px] px-4 pb-6">
+        <section id="licenses-overview" class="mb-6">
+            <div class="bg-dark-surface border border-dark-border rounded-2xl p-5">
+                <div class="flex items-center justify-between mb-4">
+                    <div>
+                        <h2 class="text-lg font-semibold text-white mb-1">Active Licenses</h2>
+                        <p class="text-xs text-gray-400">Manage your software licenses and devices</p>
+                    </div>
+                    <div class="w-10 h-10 rounded-full bg-brand-purple/20 flex items-center justify-center">
+                        <i class="fa-solid fa-key text-brand-purple"></i>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="bg-dark-elevated rounded-xl p-3">
+                        <p class="text-xs text-gray-400 mb-1">Total Licenses</p>
+                        <p class="text-2xl font-bold text-white">3</p>
+                    </div>
+                    <div class="bg-dark-elevated rounded-xl p-3">
+                        <p class="text-xs text-gray-400 mb-1">Devices Used</p>
+                        <p class="text-2xl font-bold text-white">5<span class="text-sm text-gray-400">/9</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="license-card-1" class="mb-4">
+            <div class="bg-dark-surface border border-dark-border rounded-2xl overflow-hidden">
+                <div class="p-4 border-b border-dark-border">
+                    <div class="flex items-start justify-between mb-3">
+                        <div class="flex-1">
+                            <div class="flex items-center gap-2 mb-1">
+                                <h3 class="text-base font-semibold text-white">VFX Suite Pro</h3>
+                                <span class="px-2 py-0.5 bg-brand-green/20 border border-brand-green/30 rounded-full text-[10px] font-medium text-brand-green">
+                                    Active
+                                </span>
+                            </div>
+                            <p class="text-xs text-gray-400">License Key: VFXS-PRO-2024-A7B9</p>
+                        </div>
+                        <button class="w-8 h-8 flex items-center justify-center rounded-lg bg-dark-elevated hover:bg-dark-border transition-colors">
+                            <i class="fa-solid fa-ellipsis-vertical text-gray-400"></i>
+                        </button>
+                    </div>
+                    <div class="flex items-center gap-4 text-xs">
+                        <div class="flex items-center gap-1.5">
+                            <i class="fa-regular fa-calendar text-gray-500"></i>
+                            <span class="text-gray-400">Expires: Dec 2025</span>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <i class="fa-solid fa-desktop text-gray-500"></i>
+                            <span class="text-gray-400">2/3 devices</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="p-4">
+                    <h4 class="text-xs font-semibold text-gray-300 uppercase tracking-wider mb-3">Assigned Devices</h4>
+                    
+                    <div class="space-y-3">
+                        <div class="bg-dark-elevated rounded-xl p-3">
+                            <div class="flex items-start justify-between mb-2">
+                                <div class="flex items-start gap-3 flex-1">
+                                    <div class="w-9 h-9 rounded-lg bg-dark-surface flex items-center justify-center flex-shrink-0">
+                                        <i class="fa-solid fa-laptop text-brand-blue"></i>
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <p class="text-sm font-medium text-white truncate">MacBook Pro 16"</p>
+                                        <p class="text-xs text-gray-400 truncate">macOS Sonoma 14.2</p>
+                                        <p class="text-[10px] text-gray-500 mt-1">Last active: 2 hours ago</p>
+                                    </div>
+                                </div>
+                                <button class="w-7 h-7 flex items-center justify-center rounded-lg bg-red-500/20 hover:bg-red-500/30 transition-colors flex-shrink-0 ml-2">
+                                    <i class="fa-solid fa-xmark text-xs text-red-400"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="bg-dark-elevated rounded-xl p-3">
+                            <div class="flex items-start justify-between mb-2">
+                                <div class="flex items-start gap-3 flex-1">
+                                    <div class="w-9 h-9 rounded-lg bg-dark-surface flex items-center justify-center flex-shrink-0">
+                                        <i class="fa-solid fa-desktop text-brand-purple"></i>
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <p class="text-sm font-medium text-white truncate">Studio Workstation</p>
+                                        <p class="text-xs text-gray-400 truncate">Windows 11 Pro</p>
+                                        <p class="text-[10px] text-gray-500 mt-1">Last active: 1 day ago</p>
+                                    </div>
+                                </div>
+                                <button class="w-7 h-7 flex items-center justify-center rounded-lg bg-red-500/20 hover:bg-red-500/30 transition-colors flex-shrink-0 ml-2">
+                                    <i class="fa-solid fa-xmark text-xs text-red-400"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <button class="w-full bg-dark-elevated hover:bg-dark-border transition-colors rounded-xl p-3 flex items-center justify-center gap-2 border border-dashed border-dark-border">
+                            <i class="fa-solid fa-plus text-brand-purple"></i>
+                            <span class="text-sm font-medium text-gray-300">Add Device (1 slot available)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="license-card-2" class="mb-4">
+            <div class="bg-dark-surface border border-dark-border rounded-2xl overflow-hidden">
+                <div class="p-4 border-b border-dark-border">
+                    <div class="flex items-start justify-between mb-3">
+                        <div class="flex-1">
+                            <div class="flex items-center gap-2 mb-1">
+                                <h3 class="text-base font-semibold text-white">Motion Blur Pro</h3>
+                                <span class="px-2 py-0.5 bg-brand-green/20 border border-brand-green/30 rounded-full text-[10px] font-medium text-brand-green">
+                                    Active
+                                </span>
+                            </div>
+                            <p class="text-xs text-gray-400">License Key: MBP-2024-X3Y5-Z8W2</p>
+                        </div>
+                        <button class="w-8 h-8 flex items-center justify-center rounded-lg bg-dark-elevated hover:bg-dark-border transition-colors">
+                            <i class="fa-solid fa-ellipsis-vertical text-gray-400"></i>
+                        </button>
+                    </div>
+                    <div class="flex items-center gap-4 text-xs">
+                        <div class="flex items-center gap-1.5">
+                            <i class="fa-regular fa-calendar text-gray-500"></i>
+                            <span class="text-gray-400">Expires: Jun 2025</span>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <i class="fa-solid fa-desktop text-gray-500"></i>
+                            <span class="text-gray-400">2/2 devices</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="p-4">
+                    <h4 class="text-xs font-semibold text-gray-300 uppercase tracking-wider mb-3">Assigned Devices</h4>
+                    
+                    <div class="space-y-3">
+                        <div class="bg-dark-elevated rounded-xl p-3">
+                            <div class="flex items-start justify-between mb-2">
+                                <div class="flex items-start gap-3 flex-1">
+                                    <div class="w-9 h-9 rounded-lg bg-dark-surface flex items-center justify-center flex-shrink-0">
+                                        <i class="fa-solid fa-laptop text-brand-blue"></i>
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <p class="text-sm font-medium text-white truncate">MacBook Pro 16"</p>
+                                        <p class="text-xs text-gray-400 truncate">macOS Sonoma 14.2</p>
+                                        <p class="text-[10px] text-gray-500 mt-1">Last active: 2 hours ago</p>
+                                    </div>
+                                </div>
+                                <button class="w-7 h-7 flex items-center justify-center rounded-lg bg-red-500/20 hover:bg-red-500/30 transition-colors flex-shrink-0 ml-2">
+                                    <i class="fa-solid fa-xmark text-xs text-red-400"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="bg-dark-elevated rounded-xl p-3">
+                            <div class="flex items-start justify-between mb-2">
+                                <div class="flex items-start gap-3 flex-1">
+                                    <div class="w-9 h-9 rounded-lg bg-dark-surface flex items-center justify-center flex-shrink-0">
+                                        <i class="fa-solid fa-mobile-screen text-orange-400"></i>
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <p class="text-sm font-medium text-white truncate">iPad Pro 12.9"</p>
+                                        <p class="text-xs text-gray-400 truncate">iPadOS 17</p>
+                                        <p class="text-[10px] text-gray-500 mt-1">Last active: 3 days ago</p>
+                                    </div>
+                                </div>
+                                <button class="w-7 h-7 flex items-center justify-center rounded-lg bg-red-500/20 hover:bg-red-500/30 transition-colors flex-shrink-0 ml-2">
+                                    <i class="fa-solid fa-xmark text-xs text-red-400"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="bg-dark-elevated/50 rounded-xl p-3 border border-dashed border-dark-border">
+                            <div class="flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-lock text-xs text-gray-500"></i>
+                                <span class="text-xs text-gray-500">All device slots used</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="license-card-3" class="mb-4">
+            <div class="bg-dark-surface border border-dark-border rounded-2xl overflow-hidden">
+                <div class="p-4 border-b border-dark-border">
+                    <div class="flex items-start justify-between mb-3">
+                        <div class="flex-1">
+                            <div class="flex items-center gap-2 mb-1">
+                                <h3 class="text-base font-semibold text-white">Color Grading Suite</h3>
+                                <span class="px-2 py-0.5 bg-brand-green/20 border border-brand-green/30 rounded-full text-[10px] font-medium text-brand-green">
+                                    Active
+                                </span>
+                            </div>
+                            <p class="text-xs text-gray-400">License Key: CGS-ENT-2024-P9Q1</p>
+                        </div>
+                        <button class="w-8 h-8 flex items-center justify-center rounded-lg bg-dark-elevated hover:bg-dark-border transition-colors">
+                            <i class="fa-solid fa-ellipsis-vertical text-gray-400"></i>
+                        </button>
+                    </div>
+                    <div class="flex items-center gap-4 text-xs">
+                        <div class="flex items-center gap-1.5">
+                            <i class="fa-regular fa-calendar text-gray-500"></i>
+                            <span class="text-gray-400">Expires: Mar 2026</span>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <i class="fa-solid fa-desktop text-gray-500"></i>
+                            <span class="text-gray-400">1/4 devices</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="p-4">
+                    <h4 class="text-xs font-semibold text-gray-300 uppercase tracking-wider mb-3">Assigned Devices</h4>
+                    
+                    <div class="space-y-3">
+                        <div class="bg-dark-elevated rounded-xl p-3">
+                            <div class="flex items-start justify-between mb-2">
+                                <div class="flex items-start gap-3 flex-1">
+                                    <div class="w-9 h-9 rounded-lg bg-dark-surface flex items-center justify-center flex-shrink-0">
+                                        <i class="fa-solid fa-desktop text-brand-purple"></i>
+                                    </div>
+                                    <div class="flex-1 min-w-0">
+                                        <p class="text-sm font-medium text-white truncate">Studio Workstation</p>
+                                        <p class="text-xs text-gray-400 truncate">Windows 11 Pro</p>
+                                        <p class="text-[10px] text-gray-500 mt-1">Last active: 1 day ago</p>
+                                    </div>
+                                </div>
+                                <button class="w-7 h-7 flex items-center justify-center rounded-lg bg-red-500/20 hover:bg-red-500/30 transition-colors flex-shrink-0 ml-2">
+                                    <i class="fa-solid fa-xmark text-xs text-red-400"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <button class="w-full bg-dark-elevated hover:bg-dark-border transition-colors rounded-xl p-3 flex items-center justify-center gap-2 border border-dashed border-dark-border">
+                            <i class="fa-solid fa-plus text-brand-purple"></i>
+                            <span class="text-sm font-medium text-gray-300">Add Device (3 slots available)</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="device-management-info" class="mb-4">
+            <div class="bg-dark-surface/50 border border-dark-border rounded-2xl p-4">
+                <div class="flex items-start gap-3">
+                    <div class="w-10 h-10 rounded-full bg-brand-blue/20 flex items-center justify-center flex-shrink-0">
+                        <i class="fa-solid fa-circle-info text-brand-blue"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-semibold text-white mb-1">Device Management</h4>
+                        <p class="text-xs text-gray-400 leading-relaxed">You can remove a device and assign the license to a new one. Changes take effect immediately. Each license has a maximum device limit.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="action-buttons" class="space-y-3">
+            <button class="w-full bg-brand-gradient text-white font-medium py-3.5 rounded-xl text-sm hover:opacity-90 transition-opacity flex items-center justify-center gap-2">
+                <i class="fa-solid fa-plus"></i>
+                Purchase New License
+            </button>
+            <button class="w-full bg-dark-surface border border-dark-border text-gray-300 font-medium py-3.5 rounded-xl text-sm hover:bg-dark-elevated transition-colors flex items-center justify-center gap-2">
+                <i class="fa-solid fa-download"></i>
+                Download License Report
+            </button>
+        </section>
+    </main>
+
+    <footer id="footer" class="fixed bottom-0 left-0 right-0 bg-dark-surface/95 backdrop-blur-md border-t border-dark-border z-50 pb-safe">
+        <nav class="flex items-center justify-around py-3 px-2">
+            <button class="flex flex-col items-center gap-1.5 py-1 px-4 text-gray-400 hover:text-white transition-colors">
+                <i class="fa-solid fa-graduation-cap text-xl"></i>
+                <span class="text-[10px] font-medium">Tutorials</span>
+            </button>
+            <button class="flex flex-col items-center gap-1.5 py-1 px-4 text-gray-400 hover:text-white transition-colors">
+                <i class="fa-solid fa-compass text-xl"></i>
+                <span class="text-[10px] font-medium">Discover</span>
+            </button>
+            <button class="flex flex-col items-center gap-1.5 py-1 px-4 text-brand-purple">
+                <i class="fa-solid fa-gear text-xl"></i>
+                <span class="text-[10px] font-medium">Settings</span>
+            </button>
+        </nav>
+    </footer>
+</body>
+</html>
